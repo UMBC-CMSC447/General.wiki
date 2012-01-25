@@ -1,8 +1,8 @@
 # CMSC 345 – Spring 2012 Syllabus
 ## Instructor
 Michael Wilson – mwilson3@cs.umbc.edu  
-Classroom Location - Sondheim 107  
-Section - 1081  
+Classroom Location – Sondheim 107  
+Section – 1081  
 Office Hours – Tuesday/Thursday 7:00-8:00 by appointment (ITE 201A)
 
 ## Description
