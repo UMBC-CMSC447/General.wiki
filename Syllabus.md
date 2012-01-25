@@ -1,0 +1,113 @@
+# CMSC 345 – Spring 2012 Syllabus
+## Instructor
+Michael Wilson – mwilson3@cs.umbc.edu  
+Office Hours – Tuesday/Thursday 7:00-8:00 by appointment (ITE 201A)
+
+## Description
+This course will cover software engineering and its basic concepts: the software lifecycle, requirements analysis, design, development, testing, and documentation.  
+Meets Tuesday/Thursday 5:30-6:45
+
+## Grading Policy
+Quiz – 10%  
+Effort, participation, and customer satisfaction – 30%  
+Group Project – 60%  
+Spiral 1 – 15%  
+Spiral 2 – 15%  
+Spiral 3 – 15 %  
+Demo and delivery – 15%  
+**A** >= 90%, **B** >= 80%, **C** >= 70%, **D** >= 60%, **F** < 60%  
+P >= 70% (for pass/fail), Audit credit given to those who fully participate  
+
+## Schedule
+1/26
+Lecture: Software Process, Waterfall Development
+
+1/31
+Lecture: Requirements/Use cases
+
+2/2
+Lecture: Design/UML
+
+2/7
+Lecture: Development
+
+2/9
+Lecture: Testing – Project Information – Meeting
+Groups formed, Spiral 1 Begins
+2/14
+Lecture: Maintenance/Delivery
+
+2/16
+Stand up, Meeting
+
+2/21
+Guest Lecture: Doug Gartner, the Agile Software Process
+
+2/23
+Stand up, Meeting
+
+2/28
+Quiz
+
+3/1 
+Stand up, Meeting
+
+3/6
+Activity – Requirements
+Spiral 1 Due, Spiral 2 Begins
+3/8
+Stand up, Meeting
+
+3/13
+Activity – Design
+
+3/15
+Stand up, Meeting
+
+
+Spring break
+
+3/27
+Activity – Testing
+
+3/29
+Stand up, Meeting
+
+4/3
+Activity – Delivery
+Spiral 2 Due, Spiral 3 Begins
+4/5
+Stand up, Meeting
+
+4/10
+Honest Q&A: Ask me anything about the work-a-day world
+
+4/12
+Stand up, Meeting
+
+4/17
+Free day
+
+4/19 
+Stand up, Meeting
+
+4/24
+Free day
+
+4/26
+Stand up, Meeting
+
+5/1
+Off day
+Spiral 3 Due
+5/3
+Demonstrations
+
+5/8
+Demonstrations
+
+5/10
+Demonstrations
+
+5/15
+6:00 PM – 8:00 PM: Post Mortem (discuss our experiences over the semester)
