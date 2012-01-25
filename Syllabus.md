@@ -1,6 +1,7 @@
-# CMSC 345 – Spring 2012 Syllabus
+# CMSC 345 (1081) – Spring 2012 Syllabus
 ## Instructor
 Michael Wilson – mwilson3@cs.umbc.edu  
+Classroom Location - Sondheim 107
 Office Hours – Tuesday/Thursday 7:00-8:00 by appointment (ITE 201A)
 
 ## Description
