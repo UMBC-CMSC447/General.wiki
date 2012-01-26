@@ -6,7 +6,7 @@ Git can be a little confusing to set up at first, but once you have it up and go
 Run `ssh-keygen`.  Press enter at all of the prompts.  See notes for information regarding the passphrase.  
 ![Generating an SSH key](https://github.com/UMBC-CMSC345/General/wiki/images/generate-key.png)
 
-You should find the following files in your *.ssh* directory.
+You should find the following files in your *~/.ssh* directory.
 ![SSH keygen results](https://github.com/UMBC-CMSC345/General/wiki/images/keygen-results.png)
 
 ### Notes
