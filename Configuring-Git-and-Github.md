@@ -7,6 +7,6 @@ Run `ssh-keygen`.  Press enter at all of the prompts.  See [[notes|Configuring-G
 ![Generating an SSH key](https://github.com/UMBC-CMSC345/General/wiki/images/generate-key.png)
 
 
-### Notes
+### Notes <a name="notes"></a>
 
 1.  You can choose to use a passphrase if you'd like, but I recommend not entering one for this -- otherwise, every time you push to the Git repository you'll need to enter in the passphrase.  You can fix that by following [these](http://help.github.com/ssh-key-passphrases/) directions, but I recommend against it for the purposes of this class.  Just easier.  
