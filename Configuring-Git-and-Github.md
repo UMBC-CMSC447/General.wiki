@@ -3,7 +3,7 @@ Git can be a little confusing to set up at first, but once you have it up and go
 ### Generating an SSH Authentication Key
 
 **Step 1**  
-Run `ssh-keygen`.  Press enter at all of the prompts.  See [[Configuring-Git-and-Github#notes]]
+Run `ssh-keygen`.  Press enter at all of the prompts.  See [[notes|Configuring-Git-and-Github#notes]].
 ![Generating an SSH key](https://github.com/UMBC-CMSC345/General/wiki/images/generate-key.png)
 
 
