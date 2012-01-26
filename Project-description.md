@@ -1,4 +1,4 @@
-# CMSC 345 – Fall 2011 Project
+# CMSC 345 – Spring 2012 Project
 
 You are to make a social music review system where users can upload reviews of albums.  Users will be able to share these reviews among themselves and with the public.
 
