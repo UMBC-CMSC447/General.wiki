@@ -1,24 +1,25 @@
 # CMSC 345 – Spring 2012 Project
 
-You are to make a social music review system where users can upload reviews of albums.  Users will be able to share these reviews among themselves and with the public.
+You are to make a social music store where users can purchase CDs, albums, and other types of merchandise.
 
 ### Minimum Spec
 * Allow users to create new accounts
-* Store ratings for each review and aggregate them
-* Provide different user levels for administration, moderation, and standard users, and the user interfaces to support those roles
+* Search for CDs, T-shirts, LPs, etc.
+* Provide administrative users, normal users
 * Allow album metadata
 * Allow users to "friend" one another and message each other
-* Allow users to customize their profiles
-* Allow quick lookup of artists/albums/reviews
+* Allow for user profiles
+* Allow users to store their payment info
 * Ensure security – make sure that users cannot edit other people's data through security holes, etc.
 
 ### Requirements to negotiate with your customer:
 * What type of information comprises the album metadata
 * What type of information comprises user profiles
 * What will show up on the user profile page
-* What powers administrators, moderators, and users will have
-* How the quick lookup of artists/albums/reviews will work
+* What powers administrators and users will have
+* How the search will work
 * Implementation details (database, programming language, platform)
+* Any other details
 
 ### Key Deliverables
 * Spiral 1, 2, 3 Documents
