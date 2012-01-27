@@ -17,6 +17,9 @@ where <long-string-of-characters> is (obviously) a long character string.
 Login to Github and click on "account settings" in the upper right.  
 ![Entering your account settings](https://github.com/UMBC-CMSC345/General/wiki/images/github-main.png)
 
+After that, click on SSH Public Keys on the left.  
+![SSH Public Keys](https://github.com/UMBC-CMSC345/General/wiki/images/github-ssh-settings.png)
+
 ### Notes
 
 1.  You can choose to use a passphrase if you'd like, but I recommend not entering one for this -- otherwise, every time you push to the Git repository you'll need to enter in the passphrase.  You can fix that by following [these](http://help.github.com/ssh-key-passphrases/) directions, but I recommend against it for the purposes of this class.  Just easier.  
