@@ -23,7 +23,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 ## Schedule
 |**Day** |**Content**|**Notes**|
 |:---|:------|:----|
-|1/26|**Lecture**: Software Process, Waterfall Development||
+|1/26|**Lecture**: [Software Process, Waterfall Development](slides/2012-01-26.pdf)||
 |1/31|**Lecture**: Requirements/Use cases||
 |2/2|**Lecture**: Design/UML||
 |2/7|**Lecture**: Development||
