@@ -8,5 +8,5 @@ Welcome!  This is the CMSC 345 Wiki for the Spring 2012 semester.  I'll put stuf
 
 ### Guides
 [[Presentation Guide]]  
-[Configuring Git and Github (Github Version)](http://help.github.com/set-up-git-redirect) (use this one)
-[Configuring Git and Github (My version)|Configuring Git and Github]
+[Configuring Git and Github (Github Version)](http://help.github.com/set-up-git-redirect) (use this one)  
+[[Configuring Git and Github (My version)|Configuring Git and Github]]
