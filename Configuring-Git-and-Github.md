@@ -20,7 +20,7 @@ Login to Github and click on "account settings" in the upper right.
 After that, click on SSH Public Keys on the left.  
 ![SSH Public Keys](https://github.com/UMBC-CMSC345/General/wiki/images/github-ssh-settings.png)
 
-Copy the contents of your id_rsa.pub file into the key field.
+Copy the contents of your id_rsa.pub file into the key field and click "Add Key."  Now you should be done!
 ![SSH Public Keys](https://github.com/UMBC-CMSC345/General/wiki/images/github-ssh-add-key.png)
 
 ### Notes
