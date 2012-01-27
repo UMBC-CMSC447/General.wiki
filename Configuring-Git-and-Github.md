@@ -2,7 +2,7 @@ Git can be a little confusing to set up at first, but once you have it up and go
 
 ### Generating an SSH Authentication Key
 
-Run `ssh-keygen`.  Press enter at all of the prompts.  See [notes]() for information regarding the passphrase.  
+Run `ssh-keygen`.  Press enter at all of the prompts.  See for information regarding the passphrase.  
 ![Generating an SSH key](https://github.com/UMBC-CMSC345/General/wiki/images/generate-key.png)
 
 You should find the following files in your *~/.ssh* directory.
@@ -23,6 +23,6 @@ After that, click on SSH Public Keys on the left.
 Copy the contents of your id_rsa.pub file into the key field and click "Add Key."  Now you should be done!
 ![SSH Public Keys](https://github.com/UMBC-CMSC345/General/wiki/images/github-ssh-add-key.png)
 
-### Notes
+### Notes {#Notes}
 
 1.  You can choose to use a passphrase if you'd like, but I recommend not entering one for this -- otherwise, every time you push to the Git repository you'll need to enter in the passphrase.  You can fix that by following [these](http://help.github.com/ssh-key-passphrases/) directions, but I recommend against it for the purposes of this class.  Just easier.  
