@@ -7,3 +7,8 @@ Here are the documents due at the end of every Spiral:
 * [[UI Design Document|UI Design Document]]  
 * [[Testing Report|Testing Report]]  
 * [[Code Inspection Report (CIR)|Code Inspection Report]]
+
+The deliverables due with the delivery:
+
+* Final documents from the end of Spiral 3
+* [[Administration Manual|Administration Manual]]
