@@ -8,6 +8,8 @@ Here are the documents due at the end of every Spiral:
 * [Testing Report](documents/Template_TR.doc)  
 * [Code Inspection Report (CIR)](documents/Template_CIR.doc)
 
+[Here](documents/Template_UseCase.doc) is a **use case** template, which is handy for your SRS document.
+
 The deliverables due with the delivery:
 
 * Final documents from the end of Spiral 3
