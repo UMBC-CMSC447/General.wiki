@@ -24,7 +24,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |**Day** |**Content**|**Notes**|
 |:---|:------|:----|
 |1/26|**Lecture**: [Software Process, Waterfall Development](slides/2012-01-26.pdf)||
-|1/31|**Lecture**: Requirements/Use cases||
+|1/31|**Lecture**: [Requirements/Use cases](slides/2012-01-31.pdf)|[Susan Mitchell's Slides](slides/guest/useCases_F08.ppt)|
 |2/2|**Lecture**: Design/UML||
 |2/7|**Lecture**: Development||
 |2/9|**Lecture**: Testing – Project Information – Meeting|Groups formed, Spiral 1 Begins|
