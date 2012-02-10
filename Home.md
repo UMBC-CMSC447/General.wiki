@@ -4,7 +4,7 @@ Welcome!  This is the CMSC 345 Wiki for the Spring 2012 semester.  I'll put stuf
 
 ### Project Info
 [[Project Description]]  
-[[Document Descriptions]]
+[[Document Descriptions]] 
 [[Job Descriptions]]
 
 ### Guides
