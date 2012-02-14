@@ -12,5 +12,5 @@ Here are the documents due at the end of every Spiral:
 
 The deliverables due with the delivery:
 
-* Final documents from the end of Spiral 3
+* Final documents from the end of Spiral 3, including code, on a CD  
 * [Administration Manual](documents/Template_AdminManual.doc)
