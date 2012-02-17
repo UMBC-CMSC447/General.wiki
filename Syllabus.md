@@ -27,7 +27,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |1/31|**Lecture**: [Requirements/Use cases](slides/2012-01-31.pdf)|[Susan Mitchell's Slides](slides/guest/useCases_F08.ppt)|
 |2/2|**Lecture**: [Software Design/UML](slides/2012-02-02.pdf)||
 |2/7|**Lecture**: [Development](slides/2012-02-07.pdf)||
-|2/9|**Lecture**: [Testing](slides/2012-02-09.pdf) – Project Information – *Meeting*|Groups formed, Spiral 1 Begins, [Activity Slides](slides/guest/teams_S11.ppt)|
+|2/9|**Lecture**: [Testing](slides/2012-02-09.pdf) – Project Information – *Meeting*|Groups formed, Spiral 1 Begins, [Teamwork Activity Slides](slides/guest/teams_S11.ppt)|
 |2/14|**Lecture**: [Maintenance/Delivery](slides/2012-02-14.pdf)||
 |2/16|*Stand up, Meeting*||
 |2/21|**Guest Lecture**: Doug Gartner, the Agile Software Process||
