@@ -30,7 +30,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |2/9|**Lecture**: [Testing](slides/2012-02-09.pdf) – Project Information – *Meeting*|Groups formed, Spiral 1 Begins, [Activity Slides](slides/guest/teams_S11.ppt)|
 |2/14|**Lecture**: [Maintenance/Delivery](slides/2012-02-14.pdf)||
 |2/16|*Stand up, Meeting*||
-|2/21|**Guest Lecture**: Doug Gartner, the Agile Software Process||
+|2/21|**Guest Lecture**: [Doug Gartner, the Agile Software Process](slides/guest/AgileSoftware.ppt)||
 |2/23|*Stand up, Meeting*||
 |2/28|**Quiz**||
 |3/1|*Stand up, Meeting*||
