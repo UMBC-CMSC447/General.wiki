@@ -34,7 +34,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |2/23|*Stand up, Meeting*||
 |2/28|**Quiz**||
 |3/1|*Stand up, Meeting*||
-|3/6|Activity – Requirements|Spiral 1 Due, Spiral 2 Begins|
+|3/6|Activity – [Requirements](activities/2012-03-06.pdf)|Spiral 1 Due, Spiral 2 Begins|
 |3/8|*Stand up, Meeting*||
 |3/13|Activity – Design||
 |3/15|*Stand up, Meeting*||
