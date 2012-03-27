@@ -41,7 +41,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 ||**Spring break** ||
 |3/27|Activity – [Delivery](activities/2012-03-27.pdf)||
 |3/29|*Stand up, Meeting*||
-|4/3|Activity – Delivery|Spiral 2 Due, Spiral 3 Begins|
+|4/3|Free day|Spiral 2 Due, Spiral 3 Begins|
 |4/5|*Stand up, Meeting*||
 |4/10|**Honest Q&A**: Ask me anything about the work-a-day world||
 |4/12|*Stand up, Meeting*||
