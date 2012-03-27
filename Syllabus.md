@@ -36,10 +36,10 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |3/1|*Stand up, Meeting*||
 |3/6|Activity – [Requirements](activities/2012-03-06.pdf)|Spiral 1 Due, Spiral 2 Begins|
 |3/8|*Stand up, Meeting*||
-|3/13|Activity – Design||
+|3/13|Activity – [Design](activities/2012-03-13.pdf)||
 |3/15|*Stand up, Meeting*||
 ||**Spring break** ||
-|3/27|Activity – Testing||
+|3/27|Activity – [Delivery](activities/2012-03-27.pdf)||
 |3/29|*Stand up, Meeting*||
 |4/3|Activity – Delivery|Spiral 2 Due, Spiral 3 Begins|
 |4/5|*Stand up, Meeting*||
