@@ -50,7 +50,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |4/24|Free day||
 |4/26|*Stand up, Meeting*||
 |5/1|Off day|Spiral 3 Due|
-|5/3|Demonstrations||
-|5/8|Demonstrations||
-|5/10|Demonstrations||
+|5/3|Demonstrations|5:30 - Open<br>6:00 - **Team 4**|
+|5/8|Demonstrations|5:30 - Open<br>6:00 - Open|
+|5/10|Demonstrations|5:30 - Open<br>6:00 - Open|
 |5/15|6:00 PM – 8:00 PM: Post Mortem|Discuss our experiences over the semester||
