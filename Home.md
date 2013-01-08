@@ -1,7 +1,7 @@
 Welcome!  This is the CMSC 345 Wiki for the Spring 2012 semester.  I'll put stuff on here as is necessary.
 
 [[CMSC 345 - Doug Gartner's Syllabus|Syllabus (Section 1080)]]  
-[[CMSC 345 - Doug Gartner's Syllabus|Syllabus (Section 1081)]]  
+[[CMSC 345 - Michael Wilson's Syllabus|Syllabus (Section 1081)]]  
 
 ### Project Info
 [[Project Description]]  
