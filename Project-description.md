@@ -1,5 +1,3 @@
-#CMSC 345 – Spring 2013 Project
-
 You are to make a review website of a topic to be determined by your team and your customer.  There must be a consensus between you and your customer for review topic.  Once you've determined a review topic, you must consult with your lecturer to determine if there are any added requirements to take into consideration.
 
 ### Minimum Spec
