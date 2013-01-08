@@ -1,22 +1,20 @@
-# CMSC 345 – Spring 2012 Project
+# CMSC 345 – Spring 2013 Project
 
-You are to make a social music store where users can purchase CDs, albums, and other types of merchandise.
+You are to make a review website of a topic to be determined by your team and your customer.  There must be a consensus between you and your customer for review topic.  Once you've determined a review topic, you must consult with your lecturer to determine if there are any added requirements to take into consideration.
 
 ### Minimum Spec
 * Allow users to create new accounts
-* Search for CDs, T-shirts, LPs, etc.
-* Provide administrative users, normal users
-* Allow product metadata
-* Allow users to "friend" one another and message each other
+* Search feature (what can be searched is up to your customer)
+* Provide administrative users, moderators, and normal users
+* Allow review metadata
 * Allow for user profiles
-* Allow users to store their payment info
 * Ensure security – make sure that users cannot edit other people's data through security holes, etc.
 
 ### Requirements to negotiate with your customer:
-* What type of information comprises the product metadata
+* What type of information comprises the review metadata
 * What type of information comprises user profiles
 * What will show up on the user profile page
-* What powers administrators and users will have
+* What powers administrators, moderators, and users will have
 * How the search will work
 * Implementation details (database, programming language, platform)
 * Any other details
