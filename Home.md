@@ -15,8 +15,8 @@ Welcome!  This is the CMSC 345 Wiki for the Spring 2012 semester.  I'll put stuf
 
 **Git Guides**  
 [[Configuring Git and Github (Instructor version)|Configuring Git and Github]]  
-
-[Configuring Git and Github (Github Version)](http://help.github.com/set-up-git-redirect) (use this one)  
+***
+[Configuring Git and Github (Github Version)](http://help.github.com/set-up-git-redirect)
 [Git Guide](http://rogerdudler.github.com/git-guide/)  
 [Git Remotes](http://help.github.com/remotes/) (dealing with remote repos, branches)  
 [Git cheat sheet](http://help.github.com/git-cheat-sheets/)
