@@ -14,7 +14,7 @@ Quiz - 20%
 Effort, participation, and customer satisfaction - 20%  
 Group Project – 60%  
 
-The group project will be broken down as per the following:
+The group project will be broken down as per the following:  
 Spiral 1 – 15%  
 Spiral 2 – 15%  
 Spiral 3 – 15%  
