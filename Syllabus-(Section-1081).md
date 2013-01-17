@@ -11,7 +11,7 @@ This course will cover software engineering and its basic concepts: the software
 
 ## Grading Policy
 Quiz - 20%
-Effort, participation, and customer satisfaction - 20%
+Effort, participation, and customer satisfaction - 20%  
 Group Project – 60%  
 
 The group project will be broken down as per the following:
