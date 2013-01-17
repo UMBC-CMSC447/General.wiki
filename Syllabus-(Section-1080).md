@@ -10,11 +10,11 @@ Office Hours – Tuesday/Thursday 7:00-8:00 (Location TBD)
 This course will cover software engineering and its basic concepts: the software lifecycle, requirements analysis, design, development, testing, and documentation.  In addition, group collaboration and effective communication will be stressed.
 
 ## Grading Policy
-Quiz - 20%
-Effort, participation, and customer satisfaction - 20%
+Quizzes - 20%  
+Effort, participation, and customer satisfaction - 20%  
 Group Project – 60%  
 
-The group project will be broken down as per the following:
+The group project will be broken down as per the following:  
 Spiral 1 – 15%  
 Spiral 2 – 15%  
 Spiral 3 – 15%  
