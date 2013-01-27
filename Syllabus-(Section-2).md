@@ -9,6 +9,19 @@ Office Hours – Monday/Wednesday 7:00-8:00 (ITE 201A)
 ## Description
 This course will cover software engineering and its basic concepts: the software lifecycle, requirements analysis, design, development, testing, and documentation.  In addition, group collaboration and effective communication will be stressed.
 
+## Writing Intensive
+ 
+Freshmen entering UMBC as of fall 2007 are required to take one writing intensive (WI) course as part of their general education requirements. CMSC 345 fulfills this requirement. As a WI course, CMSC 345
+engages students in writing as a form of critical inquiry and scholarly research,
+requires students to write frequently both in and/or out of class,
+provides useful feedback to students regarding their writing, and
+provides discussion of the work students are doing as writers at various points during the term.
+ 
+
+## Academic Integrity
+ 
+By enrolling in this course, each student assumes the responsibilities of an active participant in UMBC's scholarly community in which everyone's academic work and behavior are held to the highest standards of honesty. Cheating, fabrication, plagiarism, and helping others to commit these acts are all forms of academic dishonesty, and they are wrong. Academic misconduct could result in disciplinary action that may include, but is not limited to, suspension or dismissal. To read the full Student Academic Conduct Policy, consult the [Academic Integrity Resources for Students page](http://www.umbc.edu/undergrad_ed/ai/students.html), the [Faculty Handbook](http://www.umbc.edu/provost/Faculty_Handbook/contents.pdf) (Sections 14.2-14.3), or for graduate courses, the [Graduate School](http://www.umbc.edu/gradschool/essentials/proc_misconduct.html) website.
+
 ## Grading Policy
 Quizzes - 20%  
 Effort, participation, and customer satisfaction - 20%  
