@@ -12,10 +12,10 @@ This course will cover software engineering and its basic concepts: the software
 ## Writing Intensive
  
 Freshmen entering UMBC as of fall 2007 are required to take one writing intensive (WI) course as part of their general education requirements. CMSC 345 fulfills this requirement. As a WI course, CMSC 345
-engages students in writing as a form of critical inquiry and scholarly research,
-requires students to write frequently both in and/or out of class,
-provides useful feedback to students regarding their writing, and
-provides discussion of the work students are doing as writers at various points during the term.
+* engages students in writing as a form of critical inquiry and scholarly research,
+* requires students to write frequently both in and/or out of class,
+* provides useful feedback to students regarding their writing, and
+* provides discussion of the work students are doing as writers at various points during the term.
  
 
 ## Academic Integrity
@@ -24,7 +24,8 @@ By enrolling in this course, each student assumes the responsibilities of an act
 
 ## Grading Policy
 Quizzes - 20%  
-Effort, participation, and customer satisfaction - 20%  
+Customer satisfaction - 10%  
+Participation - 10%    
 Group Project – 60%  
 
 The group project will be broken down as per the following:  
