@@ -19,4 +19,4 @@ You are to make a review system of a topic to be determined by your team and you
 
 ### Key Deliverables
 * Spiral 1, 2, 3 Documents
-* Presentation/delivery at the end of the semester
+* Presentation/delivery/administration manual at the end of the semester
