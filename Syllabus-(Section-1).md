@@ -38,7 +38,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 ## Schedule
 |**Day** |**Content**|**Notes**|
 |:---|:------|:----|
-|1/29|**Lecture**: Intro|
+|1/29|**Lecture**: Intro and Teamwork|
 |1/31|**Lecture**: Requirements|
 |2/5 |**Lecture**: Design and Implementation|
 |2/7 |**Lecture**: Test|Project discussion
