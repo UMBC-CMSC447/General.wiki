@@ -2,7 +2,7 @@
 ## Instructor
 Doug Gartner – dgartner@umbc.edu  
 Classroom Location – Sondheim 111  
-Section – 1 
+Section – 1  
 Class Hours - Tuesday/Thursday 5:30-6:45  
 Office Hours – Tuesday/Thursday 7:00-8:00 (Location TBD)  
 
@@ -11,8 +11,8 @@ This course will cover software engineering and its basic concepts: the software
 
 ## Grading Policy
 Quizzes - 20%  
-Customer satisfaction - 10%
-Participation - 10%   
+Customer satisfaction - 10%  
+Participation - 10%  
 Group Project – 60%  
 
 The group project will be broken down as per the following:  
