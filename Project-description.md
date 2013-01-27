@@ -19,4 +19,10 @@ You are to make a review system of a topic to be determined by your team and you
 
 ### Key Deliverables
 * Spiral 1, 2, 3 Documents
+  * System Requirements Specification (SRS)
+  * System Design Document (SDD)
+  * UI Design Document
+  * Source Code
+  * Testing Report (TR)
+  * Code Inspection Report (CIR)
 * Presentation/delivery/administration manual at the end of the semester
