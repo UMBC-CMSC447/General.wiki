@@ -28,7 +28,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |:---|:------|:----|
 |1/29|**Lecture**: Intro|
 |1/31|**Lecture**: Requirements|
-|2/5 |**Lecture**: Design|
+|2/5 |**Lecture**: Design and Implementation|
 |2/7 |**Lecture**: Test|Project discussion
 |2/12|**Exercise**: Requirements|Form groups, spiral 1 begins
 |2/14|*Meeting*|
