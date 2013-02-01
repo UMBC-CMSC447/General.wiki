@@ -23,7 +23,7 @@ It is possible that some trading of responsibilities within phases occurs during
  
 * Oversees the development and timely delivery of the System Design Document (SDD) and the UI Design Document
 * Assembles the SDD, making sure that it is consistently formatted, and then conducts a team review of the document. If needed, makes corrections.
-* Assembles the Design Document, making sure that it is consistently formatted, and then conducts a team review of the document. If needed, makes corrections.
+* Assembles the UI Design Document, making sure that it is consistently formatted, and then conducts a team review of the document. If needed, makes corrections.
 * Keeps the team informed and on schedule for this phase
  
 **Implementation and Testing Leader**
