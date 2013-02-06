@@ -17,7 +17,7 @@ where `<long-string-of-characters>` is (obviously) a long character string.
 Login to Github and click on "account settings" in the upper right.  
 ![Entering your account settings](https://github.com/UMBC-CMSC345/General/wiki/images/github-main.png)
 
-After that, click on SSH Public Keys on the left.  
+After that, click on SSH Public Keys on the left.  You'll want to add a key here.  
 ![SSH Public Keys](https://github.com/UMBC-CMSC345/General/wiki/images/github-ssh-settings.png)
 
 Copy the contents of your id_rsa.pub file into the key field and click "Add Key."  Now you should be done!
