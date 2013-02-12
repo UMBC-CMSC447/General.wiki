@@ -38,8 +38,8 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 ## Schedule
 |**Day** |**Content**|**Notes**|
 |:---|:------|:----|
-|1/29|**Lecture**: Intro and Teamwork|
-|1/31|**Lecture**: Requirements|
+|1/29|**Lecture**: [Intro and teamwork](slides/section-1/CMSC345_Intro-Gartner.pptx)|[Lost at Sea](slides/other/lost_at_sea.pdf), [Working as a Team](slides/other/teams_S11.ppt)
+|1/31|**Lecture**: [Requirements](slides/section-1/CMSC345_Requirements.pptx)|
 |2/5 |**Lecture**: Design and Implementation|
 |2/7 |**Lecture**: Test|Project discussion
 |2/12|**Exercise**: Requirements|Form groups, spiral 1 begins
