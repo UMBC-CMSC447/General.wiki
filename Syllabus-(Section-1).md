@@ -40,13 +40,13 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |:---|:------|:----|
 |1/29|**Lecture**: [Intro and teamwork](slides/section-1/CMSC345_Intro-Gartner.pptx)|[Lost at Sea](slides/other/lost_at_sea.pdf), [Working as a Team](slides/other/teams_S11.ppt)
 |1/31|**Lecture**: [Requirements](slides/section-1/CMSC345_Requirements.pptx)|
-|2/5 |**Lecture**: Design and Implementation|
-|2/7 |**Lecture**: Test|Project discussion
-|2/12|**Exercise**: Requirements|Form groups, spiral 1 begins
-|2/14|*Meeting*|
-|2/19|**Quiz 1**|
+|2/5 |**Lecture**: [Design](slides/section-1/CMSC345_Design.pptx)|
+|2/7 |**Lecture**: [Implementation and Test](slides/section-1/CMSC345_Implementation_and_Testing.pptx)|Project discussion
+|2/12|**Exercise**: [Requirements](slides/section-1/CMSC345_Exercise_Requirements.pptx)|Form groups, spiral 1 begins
+|2/14|[*Meeting*](slides/section-1/CMSC345_Meeting.pptx)|
+|2/19|[**Quiz 1**](slides/section-1/Quiz1.docx)|
 |2/21|*Meeting*|
-|2/26|**Exercise**: Design|
+|2/26|**Exercise**: [Design](slides/section-1/CMSC345_Exercise_Design.pptx)|
 |2/28|*Meeting*|Demo preparation
 |3/5 |Spiral 1 Demos|Spiral 1 ends, spiral 2 begins
 |3/7 |*Meeting*|

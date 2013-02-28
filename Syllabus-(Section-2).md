@@ -43,11 +43,11 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |1/30|**Lecture**: [Requirements](slides/section-2/CMSC345_Requirements.pptx)|
 |2/4 |**Lecture**: [Design](slides/section-2/CMSC345_Design.pptx)|
 |2/6 |**Lecture**: [Implementation and Testing](slides/section-2/CMSC345_Implementation_and_Testing.pptx)|Project discussion
-|2/11|**Exercise**: Requirements|Form groups, spiral 1 begins
-|2/13|*Meeting*|
-|2/18|**Quiz 1**|
+|2/11|**Exercise**: [Requirements](slides/section-2/CMSC345_Exercise_Requirements.pptx)|Form groups, spiral 1 begins
+|2/13|[*Meeting*](slides/section-2/CMSC345_Meeting.pptx)|
+|2/18|**[Quiz 1](quizzes/section-2/Quiz 1.docx) ([key](quizzes/section-2/Quiz 1 Key.docx))**|
 |2/20|*Meeting*|
-|2/25|**Exercise**: Design|
+|2/25|**Exercise**: [Design](slides/section-2/CMSC345_Exercise_Design.pptx)|
 |2/27|*Meeting*|Demo preparation
 |3/4 |Spiral 1 Demos|Spiral 1 ends, spiral 2 begins
 |3/6 |*Meeting*|
