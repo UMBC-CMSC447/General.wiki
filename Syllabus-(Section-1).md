@@ -50,8 +50,8 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |2/28|*Meeting*|Demo preparation
 |3/5 |Spiral 1 Demos|Spiral 1 ends, spiral 2 begins
 |3/7 |*Meeting*|
-|3/12|**Lecture**: Delivery|
-|3/14|**Lecture**: Risk|
+|3/12|**Lecture**: [Delivery](slides/section-1/CMSC345_Delivery.pptx)|
+|3/14|**Lecture**: [Risk](slides/section-1/CMSC345_Risk.pptx)|
 |3/19|**Spring Break**|
 |3/21|**Spring Break**|
 |3/26|*Meeting*|
