@@ -56,7 +56,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |3/18|**Spring Break**|
 |3/20|**Spring Break**|
 |3/25|*Meeting*|
-|3/27|**Quiz 2**|
+|3/27|**[Quiz 2](quizzes/section-2/Quiz 2.docx) ([key](quizzes/section-2/Quiz 2 Key.docx))**|
 |4/1 |**Exercise**: Delivery|
 |4/3 |*Meeting*|Demo preparation
 |4/8 |Spiral 2 Demos|Spiral 2 ends, spiral 3 begins
