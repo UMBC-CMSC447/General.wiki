@@ -69,5 +69,5 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |5/1 |Spiral 3 Demos|Spiral 3 ends
 |5/6 |Customer demo day 1<br />Slot 1 (5:30): **Open**<br />Slot 2 (6:00): Team 3|
 |5/8 |Customer demo day 2<br />Slot 1 (5:30): **Open**<br />Slot 2 (6:00): **Open**|
-|5/13|Customer demo day 3<br />Slot 1 (5:30): **Open**<br />Slot 2 (6:00): **Open**|**Last day of class**
+|5/13|Customer demo day 3<br />Slot 1 (5:30): Team 1<br />Slot 2 (6:00): **Open**|**Last day of class**
 |5/20|**Post mortem**|
