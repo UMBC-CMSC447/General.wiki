@@ -63,7 +63,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |4/10|*Meeting*|
 |4/15|Guest: Ratan Achreja -- [The Real World](slides/guest/Achreja-Slides.pptx)|**MANDATORY ATTENDANCE**
 |4/17|*Meeting*|
-|4/22|**Guest lecturer 2**|**MANDATORY ATTENDANCE**
+|4/22|**Lecture**: [Sales vs. Development](slides/section-2/CMSC345_Sales_vs_Development.pptx)|**MANDATORY ATTENDANCE**
 |4/24|*Meeting*|Demo preparation
 |4/29|**Quiz 3**|
 |5/1 |Spiral 3 Demos|Spiral 3 ends
