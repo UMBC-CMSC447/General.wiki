@@ -70,4 +70,4 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |5/6 |Customer demo day 1<br />Slot 1 (5:30): **Open**<br />Slot 2 (6:00): Team 3<br />Special (6:30): Team 2|
 |5/8 |Customer demo day 2<br />Slot 1 (5:30): **Open**<br />Slot 2 (6:00): Team 5|
 |5/13|Customer demo day 3<br />Slot 1 (5:30): Team 1<br />Slot 2 (6:00): Team 4|**Last day of class**
-|5/20|**Post mortem**|
+|5/20|(6:00 - 8:00 PM): **Post mortem**|
