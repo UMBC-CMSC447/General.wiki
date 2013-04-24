@@ -56,18 +56,18 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |3/18|**Spring Break**|
 |3/20|**Spring Break**|
 |3/25|*Meeting*|
-|3/27|**Quiz 2**|
+|3/27|**[Quiz 2](quizzes/section-2/Quiz 2.docx) ([key](quizzes/section-2/Quiz 2 Key.docx))**|
 |4/1 |**Exercise**: Delivery|
 |4/3 |*Meeting*|Demo preparation
 |4/8 |Spiral 2 Demos|Spiral 2 ends, spiral 3 begins
 |4/10|*Meeting*|
-|4/15|**Guest lecturer 1**|**MANDATORY ATTENDANCE**
+|4/15|Guest: Ratan Achreja -- [The Real World](slides/guest/Achreja-Slides.pptx)|**MANDATORY ATTENDANCE**
 |4/17|*Meeting*|
-|4/22|**Guest lecturer 2**|**MANDATORY ATTENDANCE**
-|4/24|**Quiz 3**|
-|4/29|*Meeting*|Demo preparation
+|4/22|**Lecture**: [Sales vs. Development](slides/section-2/CMSC345_Sales_vs_Development.pptx)|**MANDATORY ATTENDANCE**
+|4/24|*Meeting*|Demo preparation
+|4/29|**Quiz 3**|
 |5/1 |Spiral 3 Demos|Spiral 3 ends
-|5/6 |Customer demo day 1|
-|5/8 |Customer demo day 2|
-|5/13|Customer demo day 3|**Last day of class**
-|5/20|**Post mortem**|
+|5/6 |Customer demo day 1<br />Slot 1 (5:30): **Open**<br />Slot 2 (6:00): Team 3<br />Special (6:30): Team 2|
+|5/8 |Customer demo day 2<br />Slot 1 (5:30): **Open**<br />Slot 2 (6:00): Team 5|
+|5/13|Customer demo day 3<br />Slot 1 (5:30): Team 1<br />Slot 2 (6:00): Team 4|**Last day of class**
+|5/20|**Post mortem**|6:00 - 8:00 PM
