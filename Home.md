@@ -1,7 +1,6 @@
 Welcome!  This is the CMSC 345 Wiki for the Fall 2013 semester.  I'll put stuff on here as is necessary.
 
 [[CMSC 345 - Section 1 (Gartner)|Syllabus (Section 1)]]  
-[[CMSC 345 - Section 2 (Wilson)|Syllabus (Section 2)]]  
 
 ### Project Info
 [[Project Description]]  
