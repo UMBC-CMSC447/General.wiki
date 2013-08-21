@@ -1,10 +1,10 @@
-# CMSC 345 – Spring 2012 Syllabus
+# CMSC 345 – Fall 2013 Syllabus
 ## Instructor
 Doug Gartner – dgartner@umbc.edu  
-Classroom Location – Sondheim 111  
+Classroom Location – Sondheim 112  
 Section – 1  
-Class Hours - Tuesday/Thursday 5:30-6:45  
-Office Hours – Tuesday/Thursday 7:00-8:00 (Location TBD)  
+Class Hours - Monday/Wednesday 5:30-6:45  
+Office Hours – By Appointment and Monday/Wednesday 7:00-8:00 (Location TBD)  
 
 ## Description
 This course will cover software engineering and its basic concepts: the software lifecycle, requirements analysis, design, development, testing, and documentation.  In addition, group collaboration and effective communication will be stressed.
