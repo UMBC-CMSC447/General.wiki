@@ -52,7 +52,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |10/7 |Spiral 1 Demos|Spiral 1 ends, spiral 2 begins
 |10/9 |*Meeting*|
 |10/14|**Lecture**: Delivery|
-|10/16|*Meeting|
+|10/16|*Meeting*|
 |10/18|**Exercise**: Delivery|
 |10/23|**Lecture**: Risk|
 |10/25|**Quiz 2**|
