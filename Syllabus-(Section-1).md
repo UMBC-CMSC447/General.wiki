@@ -38,13 +38,14 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 ## Schedule
 |**Day** |**Content**|**Notes**|
 |:---|:------|:----|
-|1/29|**Lecture**: [Intro and teamwork](slides/section-1/CMSC345_Intro-Gartner.pptx)|[Lost at Sea](slides/other/lost_at_sea.pdf), [Working as a Team](slides/other/teams_S11.ppt)
-|1/31|**Lecture**: [Requirements](slides/section-1/CMSC345_Requirements.pptx)|
-|2/5 |**Lecture**: [Design](slides/section-1/CMSC345_Design.pptx)|
-|2/7 |**Lecture**: [Implementation and Test](slides/section-1/CMSC345_Implementation_and_Testing.pptx)|Project discussion
-|2/12|**Exercise**: [Requirements](slides/section-1/CMSC345_Exercise_Requirements.pptx)|Form groups, spiral 1 begins
-|2/14|[*Meeting*](slides/section-1/CMSC345_Meeting.pptx)|
-|2/19|[**Quiz 1**](slides/section-1/Quiz1.docx)|
+|8/28|**Lecture**: Intro and teamwork|
+|9/2|**Labor Day**|
+|9/4|**Lecture**: Requirements|
+|2/5 |**Lecture**: Design|
+|2/7 |**Lecture**: Implementation and Test|Project discussion
+|2/12|**Exercise**: Requirements|Form groups, spiral 1 begins
+|2/14|*Meeting*|
+|2/19|**Quiz 1**|
 |2/21|*Meeting*|
 |2/26|**Exercise**: [Design](slides/section-1/CMSC345_Exercise_Design.pptx)|
 |2/28|*Meeting*|Demo preparation
