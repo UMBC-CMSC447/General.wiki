@@ -39,7 +39,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |**Day** |**Content**|**Notes**|
 |:---|:------|:----|
 |8/28|**Lecture**: Intro and teamwork|
-|9/2|**No Class** **Labor Day**|
+|9/2|**Labor Day** - **No Class**|
 |9/4|**Lecture**: Requirements|
 |2/5 |**Lecture**: Design|
 |2/7 |**Lecture**: Implementation and Test|Project discussion
@@ -47,12 +47,12 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |2/14|*Meeting*|
 |2/19|**Quiz 1**|
 |2/21|*Meeting*|
-|2/26|**Exercise**: [Design](slides/section-1/CMSC345_Exercise_Design.pptx)|
+|2/26|**Exercise**: Design|
 |2/28|*Meeting*|Demo preparation
 |3/5 |Spiral 1 Demos|Spiral 1 ends, spiral 2 begins
 |3/7 |*Meeting*|
-|3/12|**Lecture**: [Delivery](slides/section-1/CMSC345_Delivery.pptx)|
-|3/14|**Lecture**: [Risk](slides/section-1/CMSC345_Risk.pptx)|
+|3/12|**Lecture**: Delivery|
+|3/14|**Lecture**: Risk|
 |3/19|**Spring Break**|
 |3/21|**Spring Break**|
 |3/26|*Meeting*|
@@ -67,7 +67,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |4/25|**Quiz 3**|
 |4/30|*Meeting*|Demo preparation
 |5/2 |Spiral 3 Demos|Spiral 3 ends
-|5/7 |Customer demo day 1|Slot 1 (5:30): Team 1<br />Slot 2 (6:00): Team 3
-|5/9 |Customer demo day 2|Slot 1 (5:30): Team 2<br />Slot 2 (6:00): Team 4
-|5/14|Customer demo day 3|Slot 1 (5:30): Team 6<br />Slot 2 (6:00): Team 5
+|5/7 |Customer demo day 1|
+|5/9 |Customer demo day 2|
+|5/14|Customer demo day 3|
 |5/16|**Post mortem**|
