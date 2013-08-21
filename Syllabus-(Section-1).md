@@ -39,7 +39,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |**Day** |**Content**|**Notes**|
 |:---|:------|:----|
 |8/28|**Lecture**: Intro and teamwork|
-|9/2|**Labor Day**|
+|9/2|**No Class** **Labor Day**|
 |9/4|**Lecture**: Requirements|
 |2/5 |**Lecture**: Design|
 |2/7 |**Lecture**: Implementation and Test|Project discussion
