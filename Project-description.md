@@ -3,7 +3,7 @@ You are to make a fantasy game application of a topic to be determined by your t
 ### Minimum Spec
 * Allow users to create new accounts
 * Allow users to join a 'league' or group of sorts
-* Basic Scoring feature - assign points or value to determine leaders
+* Basic Scoring feature - assign 'points' or 'values' to determine leaders
 * Search feature (what can be searched is up to your customer)
 * Provide administrative users, moderators, and normal users
 * Allow for user profiles
