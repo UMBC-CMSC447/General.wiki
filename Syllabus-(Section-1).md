@@ -42,7 +42,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |9/2  |**Labor Day** - **No Class**|
 |9/4  |**Lecture**: [[Requirements|slides/section-1/CMSC345_Requirements.pptx]]|
 |9/9  |**Lecture**: [[Design|slides/section-1/CMSC345_Design.pptx]]|
-|9/11 |**Lecture**: Implementation and Test|Project discussion
+|9/11 |**Lecture**: [[Implementation and Test|slides/section-1/CMSC345_Implementation_and_Testing.pptx]]|Project discussion
 |9/16 |**Exercise**: Requirements|Form groups, spiral 1 begins
 |9/18 |*Meeting*|
 |9/23 |**Quiz 1**|
