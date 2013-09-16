@@ -53,7 +53,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |10/9 |*Meeting*|
 |10/14|**Lecture**: Delivery|
 |10/16|*Meeting*|
-|10/21|**Exercise**: Delivery|
+|10/21|**Lecture**: Risk|
 |10/23|**Quiz 2**|
 |10/28|*Meeting*|
 |10/30|**Guest lecturer 1**|**MANDATORY ATTENDANCE**|
@@ -61,7 +61,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |11/6 |Spiral 2 Demos|Spiral 2 ends, spiral 3 begins
 |11/11|*Meeting*|
 |11/13|**No Class**|
-|11/18|**Lecture**: Risk|
+|11/18|**Exercise**: Delivery|
 |11/20|**Guest lecturer 2**|**MANDATORY ATTENDANCE**|
 |11/25|**Quiz 3**|
 |11/27|*Meeting*|Demo preparation
