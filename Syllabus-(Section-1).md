@@ -51,9 +51,9 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |10/2 |*Meeting*|Demo preparation
 |10/7 |Spiral 1 Demos|Spiral 1 ends, spiral 2 begins
 |10/9 |*Meeting*|
-|10/14|**Lecture**: Delivery|
+|10/14|**Lecture**: [[Delivery|slides/section-1/CMSC345_Delivery.pptx]]||
 |10/16|*Meeting*|
-|10/21|**Lecture**: Risk|
+|10/21|**Lecture**: [[Risk|slides/section-1/CMSC345_Risk.pptx]]|
 |10/23|**Quiz 2**|
 |10/28|*Meeting*|
 |10/30|**Guest lecturer 1**|**MANDATORY ATTENDANCE**|
