@@ -62,7 +62,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |11/11|*Meeting*|
 |11/13|**No Class**|
 |11/18|**Exercise**: Delivery|
-|11/20|**Guest lecturer 2**|**MANDATORY ATTENDANCE**|
+|11/20|**Guest lecturer 2**|[[GWT Presentation|slides/section-1/GWT Presentation.pdf]]|
 |11/25|**Quiz 3**|
 |11/27|*Meeting*|Demo preparation
 |12/2 |Spiral 3 Demos|Spiral 3 ends
