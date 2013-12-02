@@ -67,5 +67,6 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |11/27|*Meeting*|Demo preparation
 |12/2 |Spiral 3 Demos|Spiral 3 ends
 |12/4 |Customer demo day 1| ITE 201 - **Team 2 5:30-6:00** : **Team 5 6:00-6:30** : **Team 3 6:30-7:00**
-|12/5 |Customer demo day 2| ITE 346 - **Team 1 5:30-6:00** : **Team 4 6:30-7:00** : **Team 6 7:15-7:45**
+|12/5 |Customer demo day 2| ITE 346 - **Team 1 5:30-6:00** : **Team 6 7:15-7:45**
+|12/6 |Customer demo day 3| LOC TBD - **Team 4 4:00-4:30**
 |12/16|**Post mortem**|
