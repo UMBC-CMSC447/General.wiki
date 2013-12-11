@@ -69,4 +69,4 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |12/4 |Customer demo day 1| ITE 210 - **Team 2 5:30-6:00pm** : **Team 5 6:00-6:30pm** : **Team 3 6:30-7:00pm**
 |12/5 |Customer demo day 2| ITE 346 - **Team 1 5:30-6:00pm** : **Team 6 7:15-7:45pm**
 |12/6 |Customer demo day 3| ITE 346 - **Team 4 4:00-4:30pm**
-|12/16|**Post mortem**|
+|12/16|**Post mortem**| 6:00 PM - 8:00 PM in Sondheim 112
