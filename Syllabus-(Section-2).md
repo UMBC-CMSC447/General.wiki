@@ -1,4 +1,4 @@
-# CMSC 345 – Fall 2013 Syllabus
+# CMSC 345 – Spring 2014 Syllabus
 ## Instructor
 Doug Gartner – dgartner@umbc.edu  
 Classroom Location – Sondheim 107  
