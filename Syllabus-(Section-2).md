@@ -38,9 +38,9 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 ## Schedule
 |**Day** |**Content**|**Notes**|
 |:---|:------|:----|
-|1/27 |**Lecture**: Intro and Teamwork|
-|1/29 |**Lecture**: Requirements|
-|2/03 |**Lecture**: Design|
+|1/27 |**Lecture**: [[Intro and Teamwork|slides/section-1/CMSC345_Intro-Gartner.pptx]]|
+|1/29 |**Lecture**: [[Requirements|slides/section-1/CMSC345_Requirements.pptx]]|
+|2/03 |**Lecture**: [[Design|slides/section-1/CMSC345_Design.pptx]]|
 |2/05 |**Lecture**: Implementation and Test|Project discussion
 |2/10 |**Exercise**: Requriements|Form groups, spiral 1 begins
 |2/12 |*Meeting* |
