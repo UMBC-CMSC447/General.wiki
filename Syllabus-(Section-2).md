@@ -41,7 +41,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |1/27 |**Lecture**: [[Intro and Teamwork|slides/section-1/CMSC345_Intro-Gartner.pptx]]|
 |1/29 |**Lecture**: [[Requirements|slides/section-1/CMSC345_Requirements.pptx]]|
 |2/03 |**Lecture**: [[Design|slides/section-1/CMSC345_Design.pptx]]|
-|2/05 |**Lecture**: Implementation and Test|Project discussion
+|2/05 |**Lecture**: [[Implementation and Test|slides/section-1/CMSC345_Implementation_and_Testing.pptx]]|Project discussion
 |2/10 |**Exercise**: Requriements|Form groups, spiral 1 begins
 |2/12 |*Meeting* |
 |2/17 |**Quiz 1**|
