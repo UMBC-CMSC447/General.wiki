@@ -62,7 +62,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |4/09 |**Class Cancelled**|
 |4/14 |Spiral 2 Demos|Spiral 2 ends, spiral 3 begins
 |4/16 |**Exercise**: Delivery|
-|4/21 |**Guest lecturer 2**|
+|4/21 |*Meeting*|
 |4/23 |**Quiz 3**|
 |4/28 |*Meeting*|Demo preparation
 |4/30 |Spiral 3 Demos|Spiral 3 ends
