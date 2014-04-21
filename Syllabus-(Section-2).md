@@ -57,7 +57,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |3/24 |**Lecture**: [[Risk|slides/section-1/CMSC345_Risk.pptx]]|
 |3/26 |**Quiz 2**|
 |3/31 |*Meeting*|
-|4/02 |**Guest lecturer 1**|**MANDATORY ATTENDANCE**|
+|4/02 |**Guest lecturer 1**|[[GWT Presentation|slides/section-1/GWT Presentation.pdf]]|
 |4/07 |*Meeting*|Demo preparation
 |4/09 |**Class Cancelled**|
 |4/14 |Spiral 2 Demos|Spiral 2 ends, spiral 3 begins
