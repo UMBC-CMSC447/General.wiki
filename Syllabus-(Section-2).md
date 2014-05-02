@@ -66,7 +66,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |4/23 |**Quiz 3**|
 |4/28 |*Meeting*|Demo preparation
 |4/30 |Spiral 3 Demos|Spiral 3 ends
-|5/05 |**5:30**:Team 1 Final, **6:10**:Team 2 Final|
+|5/05 |**5:30**:Team 6 Final, **6:10**:Team 1 Final|
 |5/07 |Customer demo day 2|
 |5/12 |Customer demo day 3| 
 |5/19 |**Post mortem**|
