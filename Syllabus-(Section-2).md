@@ -69,4 +69,4 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |5/05 |**5:30**:Team 6 Final, **6:00**:Team 1 Final| Sondheim 107
 |5/12 |**5:30**:Team 5 Final, **6:00**:Team 4 Final, **6:30**:Team 3 Final| Sondheim 107
 |5/13 |**5:30**:Team 2 Final| Sondheim 107
-|5/19 |**Post mortem**|
+|5/19 |**Post mortem** **6:00pm**| Sondheim 107
