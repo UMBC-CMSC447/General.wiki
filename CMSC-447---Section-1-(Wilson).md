@@ -1,0 +1,72 @@
+# CMSC 447 – Spring 2015 Syllabus
+## Instructor
+Mike Wilson – mwilson3@umbc.edu  
+Classroom Location – Math and Psychology 103  
+Section – 1  
+Class Hours - Tuesday/Thursday 5:30-6:45  
+Office Hours – By Appointment and Tuesday/Thursday 7:00-8:00 (ITE-201A)  
+
+## Description
+This course will cover software engineering and its basic concepts: the software lifecycle, requirements analysis, design, development, testing, and documentation.  In addition, group collaboration and effective communication will be stressed.
+
+## Writing Intensive
+ 
+Freshmen entering UMBC as of fall 2007 are required to take one writing intensive (WI) course as part of their general education requirements. CMSC 447 fulfills this requirement. As a WI course, CMSC 447
+* engages students in writing as a form of critical inquiry and scholarly research,
+* requires students to write frequently both in and/or out of class,
+* provides useful feedback to students regarding their writing, and
+* provides discussion of the work students are doing as writers at various points during the term.
+ 
+## Academic Integrity
+ 
+By enrolling in this course, each student assumes the responsibilities of an active participant in UMBC's scholarly community in which everyone's academic work and behavior are held to the highest standards of honesty. Cheating, fabrication, plagiarism, and helping others to commit these acts are all forms of academic dishonesty, and they are wrong. Academic misconduct could result in disciplinary action that may include, but is not limited to, suspension or dismissal. To read the full Student Academic Conduct Policy, consult the [Academic Integrity Resources for Students page](http://www.umbc.edu/undergrad_ed/ai/students.html), the [Faculty Handbook](http://www.umbc.edu/provost/Faculty_Handbook/contents.pdf) (Sections 14.2-14.3), or for graduate courses, the [Graduate School](http://www.umbc.edu/gradschool/essentials/proc_misconduct.html) website.
+
+## Grading Policy
+Quizzes - 20%  
+Customer satisfaction - 10%  
+Participation - 10%  
+Group Project – 60%  
+
+The group project will be broken down as per the following:  
+Spiral 1 – 15%  
+Spiral 2 – 15%  
+Spiral 3 – 15%  
+Demo and delivery – 15%  
+**A** >= 90%, **B** >= 80%, **C** >= 70%, **D** >= 60%, **F** < 60%  
+P >= 70% (for pass/fail), Audit credit given to those who fully participate  
+
+## Schedule
+|**Day** |**Content**|**Notes**|
+|:---|:------|:----|
+|1/27 |**Lecture**: Intro and Teamwork|
+|1/29 |**Lecture**: Requirements|
+|2/03 |**Lecture**: Design|
+|2/05 |**Lecture**: Implementation and Test|Project discussion
+|2/10 |**Exercise**: Requirements|Form groups, spiral 1 begins
+|2/12 |*Meeting* |
+|2/17 |**Quiz 1**|
+|2/19 |*Meeting*|
+|2/24 |**Exercise**: Design|
+|2/26 |*Meeting*|Demo preparation
+|3/03 |Spiral 1 Demos|Spiral 1 ends, spiral 2 begins
+|3/05 |*Meeting*|
+|3/10 |**Lecture**: Delivery|
+|3/12 |*Meeting*|
+|3/17 |**No Class**|Spring Break
+|3/19 |**No Class**|Spring Break
+|3/24 |**Lecture**: Risk|
+|3/26 |**Quiz 2**|
+|3/31 |*Meeting*|
+|4/02 |**Guest lecturer 1**| |
+|4/07 |*Meeting*|Demo preparation
+|4/09 |**Guest lecturer 2**|
+|4/14 |Spiral 2 Demos|Spiral 2 ends, spiral 3 begins
+|4/16 |**Exercise**: Delivery|
+|4/21 |*Meeting*|
+|4/23 |**Quiz 3**|
+|4/28 |*Meeting*|Demo preparation
+|4/30 |Spiral 3 Demos|Spiral 3 ends
+|5/05 |Final presentations|MP 103
+|5/7 |Final presentations|MP 103
+|5/12 |Final presentations|MP 103
+|5/14 |**6:00pm**: Post Mortem|MP 103
