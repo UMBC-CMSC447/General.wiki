@@ -38,35 +38,35 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 ## Schedule
 |**Day** |**Content**|**Notes**|
 |:---|:------|:----|
-|1/27 |**Lecture**: [[Intro and Teamwork|slides/section-1/CMSC345_Intro-Gartner.pptx]]|
-|1/29 |**Lecture**: [[Requirements|slides/section-1/CMSC345_Requirements.pptx]]|
-|2/03 |**Lecture**: [[Design|slides/section-1/CMSC345_Design.pptx]]|
-|2/05 |**Lecture**: [[Implementation and Test|slides/section-1/CMSC345_Implementation_and_Testing.pptx]]|Project discussion
-|2/10 |**Exercise**: Requriements|Form groups, spiral 1 begins
-|2/12 |*Meeting* |
-|2/17 |**Quiz 1**|
-|2/19 |*Meeting*|
-|2/24 |**Exercise**: Design|
-|2/26 |*Meeting*|Demo preparation
-|3/03 |Spiral 1 Demos|Spiral 1 ends, spiral 2 begins
-|3/05 |*Meeting*|
-|3/10 |**Lecture**: [[Delivery|slides/section-1/CMSC345_Delivery.pptx]]|
-|3/12 |*Meeting*|
-|3/17 |**No Class**|Spring Break
-|3/19 |**No Class**|Spring Break
-|3/24 |**Lecture**: [[Risk|slides/section-1/CMSC345_Risk.pptx]]|
-|3/26 |**Quiz 2**|
-|3/31 |*Meeting*|
-|4/02 |**Guest lecturer 1**|[[GWT Presentation|slides/section-1/GWT Presentation.pdf]]|
-|4/07 |*Meeting*|Demo preparation
-|4/09 |**Class Cancelled**|
-|4/14 |Spiral 2 Demos|Spiral 2 ends, spiral 3 begins
-|4/16 |**Exercise**: Delivery|
-|4/21 |*Meeting*|
-|4/23 |**Quiz 3**|
-|4/28 |*Meeting*|Demo preparation
-|4/30 |Spiral 3 Demos|Spiral 3 ends
-|5/05 |**5:30**:Team 6 Final, **6:00**:Team 1 Final| Sondheim 107
-|5/12 |**5:30**:Team 5 Final, **6:00**:Team 4 Final, **6:30**:Team 3 Final| Sondheim 107
-|5/13 |**5:30**:Team 2 Final| Sondheim 107
-|5/19 |**6:00pm**: Post Mortem| Sondheim 107
+|1/26 |**Lecture**: Intro and Teamwork|
+|1/28 |**Lecture**: Requirements|
+|2/02 |**Lecture**: Design|
+|2/04 |**Lecture**: Implementation and Test|Project discussion
+|2/09 |**Exercise**: Requirements|Form groups, spiral 1 begins
+|2/11 |*Meeting* |
+|2/16 |**Quiz 1**|
+|2/18 |*Meeting*|
+|2/23 |**Exercise**: Design|
+|2/24 |*Meeting*|Demo preparation
+|3/02 |Spiral 1 Demos|Spiral 1 ends, spiral 2 begins
+|3/04 |*Meeting*|
+|3/09 |**Lecture**: Delivery|
+|3/11 |*Meeting*|
+|3/16 |**No Class**|Spring Break
+|3/18 |**No Class**|Spring Break
+|3/23 |**Lecture**: Risk|
+|3/25 |**Quiz 2**|
+|3/30 |*Meeting*|
+|4/01 |**Guest lecturer 1**| |
+|4/06 |*Meeting*|Demo preparation
+|4/08 |**Guest lecturer 2**|
+|4/13 |Spiral 2 Demos|Spiral 2 ends, spiral 3 begins
+|4/15 |**Exercise**: Delivery|
+|4/20 |*Meeting*|
+|4/22 |**Quiz 3**|
+|4/27 |*Meeting*|Demo preparation
+|4/29 |Spiral 3 Demos|Spiral 3 ends
+|5/04 |Final presentations|MP 012
+|5/06 |Final presentations|MP 012
+|5/11 |Final presentations|MP 012
+|5/13 |**6:00pm**: Post Mortem|MP 012
