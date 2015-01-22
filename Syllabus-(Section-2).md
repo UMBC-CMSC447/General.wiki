@@ -1,4 +1,4 @@
-# CMSC 345 – Spring 2014 Syllabus
+# CMSC 345 – Spring 2015 Syllabus
 ## Instructor
 Doug Gartner – dgartner@umbc.edu  
 Classroom Location – Math & Psychology 012  
