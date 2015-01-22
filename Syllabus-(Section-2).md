@@ -1,7 +1,7 @@
 # CMSC 345 – Spring 2014 Syllabus
 ## Instructor
 Doug Gartner – dgartner@umbc.edu  
-Classroom Location – Math & Psychology 012 
+Classroom Location – Math & Psychology 012  
 Section – 2  
 Class Hours - Monday/Wednesday 5:30-6:45  
 Office Hours – By Appointment and Monday/Wednesday 7:00-8:00 (ROOM TBD)  
