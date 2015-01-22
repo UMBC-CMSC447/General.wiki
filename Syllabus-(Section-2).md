@@ -4,7 +4,7 @@ Doug Gartner – dgartner@umbc.edu
 Classroom Location – Math & Psychology 012  
 Section – 2  
 Class Hours - Monday/Wednesday 5:30-6:45  
-Office Hours – By Appointment and Monday/Wednesday 7:00-8:00 (ROOM TBD)  
+Office Hours – By Appointment and Monday/Wednesday 7:00-8:00 (Room TBD)  
 
 ## Description
 This course will cover software engineering and its basic concepts: the software lifecycle, requirements analysis, design, development, testing, and documentation.  In addition, group collaboration and effective communication will be stressed.
