@@ -69,4 +69,4 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |5/04 |Final presentations|MP 012
 |5/06 |Final presentations|MP 012
 |5/11 |Final presentations|MP 012
-|5/13 |**6:00pm**: Post Mortem|MP 012
+|5/18 |**6:00pm**: Post Mortem|MP 012
