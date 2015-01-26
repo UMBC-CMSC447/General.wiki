@@ -47,7 +47,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |2/16 |**Quiz 1**|
 |2/18 |*Meeting*|
 |2/23 |**Exercise**: Design|
-|2/24 |*Meeting*|Demo preparation
+|2/25 |*Meeting*|Demo preparation
 |3/02 |Spiral 1 Demos|Spiral 1 ends, spiral 2 begins
 |3/04 |*Meeting*|
 |3/09 |**Lecture**: Delivery|
