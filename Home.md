@@ -12,7 +12,6 @@ Welcome!  This is the CMSC 447 Wiki for the Spring 2015 semester.  I'll put stuf
 ### Guides
 
 **Class Guides**  
-[[Presentation Guide]]  
 
 **Git Guides**  
 [[Configuring Git and Github (Instructor version)|Configuring Git and Github]]  
