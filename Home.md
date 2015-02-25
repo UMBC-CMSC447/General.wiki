@@ -5,7 +5,7 @@ Welcome!  This is the CMSC 447 Wiki for the Spring 2015 semester.  I'll put stuf
 [[CMSC 447 - Section 2 (Gartner)|Syllabus (Section 2)]]  
 
 ### Project Info
-[[Project Description]]  
+[Project Description](http://umbc-cmsc447.github.io/project.html)  
 [[Document Descriptions]]  
 [[Job Descriptions]]
 
