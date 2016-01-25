@@ -1,4 +1,4 @@
-Welcome!  This is the CMSC 447 Wiki for the Spring 2015 semester.  I'll put stuff on here as is necessary.
+Welcome!  This is the CMSC 447 Wiki for the Spring 2016 semester.  I'll put stuff on here as is necessary.
 
 ### Syllabus
 [[CMSC 447 - Section 1 (Gartner)|Syllabus (Section 1)]]  
