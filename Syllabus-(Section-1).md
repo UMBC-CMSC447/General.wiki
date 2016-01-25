@@ -38,7 +38,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 ## Schedule
 |**Day** |**Content**|**Notes**|
 |:---|:------|:----|
-|1/26 |**Class Cancelled**: Snow Day|
+|1/26 |**Class Cancelled**|Snow Day
 |1/28 |**Lecture**: Intro and Teamwork|
 |2/02 |**Lecture**: Requirements|
 |2/04 |**Lecture**: Design|
