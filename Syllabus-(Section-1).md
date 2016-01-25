@@ -1,10 +1,10 @@
-# CMSC 447 – Spring 2015 Syllabus
+# CMSC 447 – Spring 2016 Syllabus
 ## Instructor
-Mike Wilson – mwilson3@umbc.edu  
-Classroom Location – Math and Psychology 103  
+Doug Gartner – dgartner@umbc.edu  
+Classroom Location – Sherman Hall 151  
 Section – 1  
 Class Hours - Tuesday/Thursday 5:30-6:45  
-Office Hours – By Appointment and Tuesday/Thursday 7:00-8:00 (ITE-201A)  
+Office Hours – By Appointment and Tuesday/Thursday 7:00-8:00 (ITE-201F)  
 
 ## Description
 This course will cover software engineering and its basic concepts: the software lifecycle, requirements analysis, design, development, testing, and documentation.  In addition, group collaboration and effective communication will be stressed.
@@ -38,35 +38,36 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 ## Schedule
 |**Day** |**Content**|**Notes**|
 |:---|:------|:----|
-|1/27 |**Lecture**: Intro and Teamwork|
-|1/29 |**Lecture**: Requirements|
-|2/03 |**Lecture**: Design|
-|2/05 |**Lecture**: Implementation and Test|Project discussion
-|2/10 |**Exercise**: Requirements|Form groups, spiral 1 begins
-|2/12 |*Meeting* |
-|2/17 |**Quiz 1**|
-|2/19 |*Meeting*|
-|2/24 |**Exercise**: Design|
-|2/26 |*Meeting*|Demo preparation
+|1/26 |**Class Cancelled**: Snow Day|
+|1/28 |**Lecture**: Intro and Teamwork|
+|2/02 |**Lecture**: Requirements|
+|2/04 |**Lecture**: Design|
+|2/09 |**Lecture**: Implementation and Test|Project discussion
+|2/11 |**Exercise**: Requirements|Form groups, spiral 1 begins
+|2/16 |*Meeting*|
+|2/18 |**Meet With Customers**|
+|2/23 |**Quiz 1**|
+|2/25 |**Exercise**: Design|
+|3/01 |*Meeting*|Demo preparation
 |3/03 |Spiral 1 Demos|Spiral 1 ends, spiral 2 begins
-|3/05 |*Meeting*|
+|3/08 |*Meeting*|
 |3/10 |**Lecture**: Delivery|
-|3/12 |*Meeting*|
+|3/15 |**No Class**|Spring Break
 |3/17 |**No Class**|Spring Break
-|3/19 |**No Class**|Spring Break
+|3/22 |*Meeting*|
 |3/24 |**Lecture**: Risk|
-|3/26 |**Quiz 2**|
+|3/29 |**Quiz 2**|
 |3/31 |*Meeting*|
-|4/02 |**Guest lecturer 1**| |
+|4/05 |**Guest lecturer 1**| |
 |4/07 |*Meeting*|Demo preparation
-|4/09 |**Guest lecturer 2**|
+|4/12 |**Guest lecturer 2**|
 |4/14 |Spiral 2 Demos|Spiral 2 ends, spiral 3 begins
-|4/16 |**Exercise**: Delivery|
+|4/19 |**Exercise**: Delivery|
 |4/21 |*Meeting*|
-|4/23 |**Quiz 3**|
+|4/26 |**Quiz 3**|
 |4/28 |*Meeting*|Demo preparation
 |4/30 |Spiral 3 Demos|Spiral 3 ends
-|5/05 |Final presentations|MP 103
-|5/7 |Final presentations|MP 103
-|5/12 |Final presentations|MP 103
-|5/14 |**6:00pm**: Post Mortem|MP 103
+|5/03 |Final presentations|Sherman 151
+|5/05 |Final presentations|Sherman 151
+|5/10 |Final presentations|Sherman 151
+|5/12 |**6:00pm**: Post Mortem|Sherman 151
