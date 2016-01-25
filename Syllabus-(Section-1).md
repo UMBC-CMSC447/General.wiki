@@ -63,10 +63,9 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |4/12 |**Guest lecturer 2**|
 |4/14 |Spiral 2 Demos|Spiral 2 ends, spiral 3 begins
 |4/19 |**Exercise**: Delivery|
-|4/21 |*Meeting*|
-|4/26 |**Quiz 3**|
-|4/28 |*Meeting*|Demo preparation
-|4/30 |Spiral 3 Demos|Spiral 3 ends
+|4/21 |**Quiz 3**|
+|4/26 |*Meeting*|Demo preparation
+|4/28 |Spiral 3 Demos|Spiral 3 ends
 |5/03 |Final presentations|Sherman 151
 |5/05 |Final presentations|Sherman 151
 |5/10 |Final presentations|Sherman 151
