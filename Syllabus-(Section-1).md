@@ -40,7 +40,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |:---|:------|:----|
 |1/26 |**Class Cancelled**|Snow Day
 |1/28 |**Lecture**: [Intro and teamwork](slides/section-1/CMSC447_Intro-Gartner.pptx)|
-|2/02 |**Lecture**: Requirements|
+|2/02 |**Lecture**: [Requirements](slides/section-1/CMSC447_Requirements.pptx)|
 |2/04 |**Lecture**: Design|
 |2/09 |**Lecture**: Implementation and Test|Project discussion
 |2/11 |**Exercise**: Requirements|Form groups, spiral 1 begins
