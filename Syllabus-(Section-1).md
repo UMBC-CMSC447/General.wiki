@@ -46,7 +46,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |2/11 |**Exercise**: Requirements|Form groups, spiral 1 begins
 |2/16 |**Meet With Customers**|
 |2/18 |**Form Requirements**|
-|2/23 |**No Class**|
+|2/23 |**No Class**|Brainstorm and Prototype
 |2/25 |**Quiz 1**|
 |3/01 |**Exercise**: Design|
 |3/03 |*Meeting*|Demo preparation
