@@ -43,7 +43,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |2/02 |**Lecture**: [Requirements](slides/section-1/CMSC447_Requirements.pptx)|
 |2/04 |**Lecture**: [Design](slides/section-1/CMSC447_Design.pptx)|
 |2/09 |**Lecture**: [Implementation and Testing](slides/section-1/CMSC447_Implementation_and_Testing.pptx)||Project discussion
-|2/11 |**Exercise**: Requirements|Form groups, spiral 1 begins
+|2/11 |**Exercise**: [Requirements](slides/section-1/CMSC447_Exercise_Requirements.pptx)||Form groups, spiral 1 begins
 |2/16 |**Meet With Customers**|
 |2/18 |**Form Requirements**|
 |2/23 |**No Class**|Brainstorm and Prototype
