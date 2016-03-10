@@ -51,11 +51,11 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |3/01 |**Quiz 1**|
 |3/03 |*Meeting*|Demo preparation
 |3/08 |Spiral 1 Demos|Spiral 1 ends, spiral 2 begins
-|3/10 |**Lecture**: Delivery|
+|3/10 |**Lecture**: Delivery and Risk|
 |3/15 |**No Class**|Spring Break
 |3/17 |**No Class**|Spring Break
 |3/22 |*Meeting*|
-|3/24 |**Lecture**: Risk|
+|3/24 |**Lecture**: AWS|
 |3/29 |**Quiz 2**|
 |3/31 |*Meeting*|
 |4/05 |**Guest lecturer 1**| |
