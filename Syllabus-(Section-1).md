@@ -60,7 +60,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |3/31 |*Meeting*|
 |4/05 |**Guest lecturer 1**| |
 |4/07 |*Meeting*|Demo preparation
-|4/12 |**Guest lecturer 2**|
+|4/12 |**Guest lecturer 2**|[Cloud Slides](slides/section-1/Cloud-pres.pptx)|
 |4/14 |Spiral 2 Demos|Spiral 2 ends, spiral 3 begins
 |4/19 |**Exercise**: Delivery|
 |4/21 |**Quiz 3**|
