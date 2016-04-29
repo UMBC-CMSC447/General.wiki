@@ -66,7 +66,7 @@ P >= 70% (for pass/fail), Audit credit given to those who fully participate
 |4/21 |**Quiz 3**|
 |4/26 |*Meeting*|Demo preparation
 |4/28 |Spiral 3 Demos|Spiral 3 ends
-|5/03 |Final presentations - **5:30 - 6:00pm:** Team 6 **6:00 - 6:30pm:** Team 4|Sherman 151
+|5/03 |Final presentations - **5:30 - 6:00pm:** Team 6 **6:00 - 6:30pm:** Team 1|Sherman 151
 |5/05 |Final presentations - **5:30 - 6:00pm:** Team 2 **6:00 - 6:30pm:** Team 3|Sherman 151
-|5/10 |Final presentations - **5:30 - 6:00pm:** Team 1 **6:00 - 6:30pm:** Team 5|Sherman 151
+|5/10 |Final presentations - **5:30 - 6:00pm:** Team 4 **6:00 - 6:30pm:** Team 5|Sherman 151
 |5/12 |**6:00pm**: Post Mortem|Sherman 151
